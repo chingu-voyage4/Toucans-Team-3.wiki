@@ -18,3 +18,6 @@ My name is Shav, from the Bay Area, California. I've been studying web dev for a
 Good to be here and meet you all
 
 # Tony
+## Background
+
+I'm Tony from San Diego. I've dabbled in web dev for about 5 years now. Currently stuck on "Smallest Common Multiple" on FreeCodeCamp. I'm what I like to call an "aspiring nerd". I'm married with 3 kids so stay busy, I work in Client Services, and they let me dabble around in code every now and then. What i'd like to get out of this is just more experience and another project under my belt, and maybe someone can help me with smallest common multiple lol 
