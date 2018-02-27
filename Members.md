@@ -19,3 +19,12 @@ Long-term: I want an end-project that I can add to my portfolio and show to empl
 
 # Karthik
 
+My name is Karthik from Bay Area as well. I have been computer networking/automation/testing most of my career. I am moving towards development now. I have been working on Angular for past month at my work. I have some knowledge of html, css, js. I am planning to work on this project after work and weekends. Nice to meet you all.
+
+# Shav (Sparta)
+
+My name is Shav, from the Bay Area, California. I've been studying web dev for about a year and a half. I'm not currently working at the moment, so have a lot of free time off to study more, kind of want to get into more backend stuff. I like to go to meetups on my free days, usually programming related.
+
+Good to be here and meet you all
+
+# Tony
