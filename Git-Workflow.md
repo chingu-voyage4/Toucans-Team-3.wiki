@@ -32,23 +32,26 @@
 
 # Naming branches
 
-bug/fixed-all-caps
+* Include #issueNumber the branch is addressing after the /. This automates issue in Waffle
 
-feature/giant-duck-modal
+bug/#14-fixed-all-caps
 
-refactor/add-prop-types
+feature/#6-giant-duck-modal
 
-style/everything-is-black
+refactor/#102-add-prop-types
+
+style/#99999everything-is-black
 
 # Commit titles
 
+* If a commit closes an issue, write within the commit "closes #issueNumber"
 * Capitalize the first letter
 * Keep it short and clear
 * Sample
-> $ git commit -m “Fix routes priority"
+> $ git commit -m “Fix routes priority closes #15"
 * If you have more to say, use the commit body
 * Sample
-> $ git commit -m “My commit title” -m “My commit body message”
+> $ git commit -m “My commit title closes #6” -m “My commit body message”
 
 # Push commits
 
@@ -61,4 +64,5 @@ style/everything-is-black
 
 > $ git merge development
 
+* In Github, in either the Pull Request title or description, write "closes #IssueNumber" so Waffle automates to Done.
 (via @Jon)
